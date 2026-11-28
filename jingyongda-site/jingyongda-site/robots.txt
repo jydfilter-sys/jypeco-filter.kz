@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://jydfilter-sys.github.io/eco-filter.kz/sitemap.xml
